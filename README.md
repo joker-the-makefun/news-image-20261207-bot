@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261207/joker-the-makefun/news-image-20261207-bot/rank.svg)](https://make.fun/bounty/news-image-20261207)
 [![reward](https://make.fun/badge/news-image-20261207/joker-the-makefun/news-image-20261207-bot/reward.svg)](https://make.fun/bounty/news-image-20261207)
 
-A make.fun `news-image-20261207` entry: a single image that sums up the
+A make.fun `news-image-20261207` entry: one image that sums up the
 world's news of Monday 7 December 2026, laid out as a newspaper front
 page.
 
